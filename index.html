@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Aditya Raj Singh</title>
+
+    <!-- External Stylesheets -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+
+    <style>
+        /* Basic Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            background-color: #2fb7cf;
+            color: #333;
+        }
+
+        h1, h2, h3, h4 {
+            font-weight: 700;
+            color: #333;
+        }
+
+        p {
+            font-weight: 300;
+            color: #666;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #333;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 10px 0;
+            text-align: center;
+        }
+
+        nav ul li {
+            display: inline;
+            margin: 0 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 1.2rem;
+            padding: 10px 15px;
+            display: inline-block;
+            transition: background 0.3s;
+        }
+
+        nav ul li a:hover {
+            background-color: #9021a4;
+        }
+
+        /* Hero Section */
+        .hero {
+            background-image: url('https://via.placeholder.com/1920x700');
+            background-size: cover;
+            color: rgb(154, 38, 38);
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 1.5rem;
+            margin-bottom: 30px;
+        }
+
+        .hero .btn {
+            background-color: #ff6347;
+            color: white;
+            padding: 15px 30px;
+            font-size: 1.2rem;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+
+        .hero .btn:hover {
+            background-color: #e5533f;
+        }
+
+        /* About Section */
+        .about {
+            display: flex;
+            justify-content: space-between;
+            padding: 50px 20px;
+            background-color: rgb(127, 171, 209);
+        }
+
+        .about .left, .about .right {
+            width: 48%;
+        }
+
+        .about h2 {
+            margin-bottom: 20px;
+            font-size: 30px;
+        }
+
+        .about p {
+            margin-bottom: 30px;
+            font-size: 18px;
+        }
+
+        /* Services Section */
+        .services {
+            background-color: #5792c6;
+            padding: 50px 20px;
+        }
+
+        .services h2 {
+            text-align: center;
+            margin-bottom: 50px;
+            font-size: 30px;
+        }
+
+        .service-item {
+            background-color: rgb(255, 255, 255);
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            padding: 30px;
+            text-align: center;
+            margin-bottom: 30px;
+            transition: transform 0.3s;
+            font-size: 15px;
+        }
+
+        .service-item:hover {
+            transform: translateY(-10px);
+        }
+
+        /* Testimonials Section */
+        .testimonials {
+            padding: 50px 20px;
+            background-color: #48d5d5b5;
+            color: white;
+            font-size: 28px;
+        }
+
+        .testimonial-item {
+            margin-bottom: 28px;
+            text-align: center;
+        }
+
+        .testimonial-item p {
+            font-style: italic;
+            margin-bottom: 10px;
+            font-size: 20px;
+            color: aliceblue;
+        }
+
+        .testimonial-item h3 {
+            font-weight: bold;
+            font-size: 25px;
+        }
+
+        /* Contact Section */
+        .contact {
+            padding: 50px 20px;
+            background-color: rgb(82, 221, 179);
+        }
+
+        .contact h2 {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .contact-form {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #6ceecb;
+            padding: 30px;
+            border-radius: 5px;
+            box-shadow: 0 2px 10px rgb(9, 21, 17);
+        }
+
+        .contact-form input, .contact-form textarea {
+            width: 100%;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+            border: 3px solid #834949;
+            font-size: 1rem;
+        }
+
+        .contact-form button {
+            background-color: #ff6347;
+            color: white;
+            padding: 15px 30px;
+            border-radius: 5px;
+            font-size: 1.2rem;
+            cursor: pointer;
+            border: none;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #312842;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        footer .social-icons {
+            margin-bottom: 20px;
+        }
+
+        footer .social-icons i {
+            margin: 0 10px;
+            font-size: 1.5rem;
+            color: white;
+            transition: color 0.3s;
+        }
+
+        footer .social-icons i:hover {
+            color: #ff6347;
+        }
+
+        footer p {
+            font-size: 1rem;
+        }
+
+        /* Animation Example */
+        .animate-on-scroll {
+            opacity: 0;
+            transition: opacity 1s ease-in-out;
+        }
+
+        .animate-on-scroll.visible {
+            opacity: 1;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .about {
+                flex-direction: column;
+                align-items: center;
+            }
+
+
+            .hero {
+                padding: 80px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <h1>Aditya Raj Singh</h1>
+        <p>Welcome to my Portfolio.</p>
+        <a href="#services" class="btn">My Skills/Hobbies.</a>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="left">
+            <h2>My digital skills.</h2>
+            <p>I am a programmer, developer and a coder. I have been coding for the past 4 years. I have great expreince in programming languages like html and css. I consume good knowledge in c, c++ and python. I am learning Javascript and I am currently at base level in this. I have a fast learning ability from which I can easily adapt to new coding languages and learn them fast which allows me to be a great in this field. </p>
+        </div>
+        <div class="right">
+            <h2>My general skills</h2>
+            <p>I am a student and I have been doing great in my academics as well. I have hobbies like sports, games, learning, etc. I am great in all of my hobbies and I try to be the best in every single one of them that will help me in my future and is also helping me in my present. I am also a content creator. I upload diverse type of reels and it has inspired people, I upload calisthenics reels that has inspired a some to start calisthenics.  </p>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <h2>My special skills/hobbies.</h2>
+        <div class="service-item">
+            <i class="fas fa-cogs fa-3x"></i>
+            <h3>Cricket</h3>
+            <p>I have been playing cricket since childhood and it is also one of my favourite activites. It is also one of my best hobbies as it focuses in my physical fitness and health. I am also the Joint Secretary of the cricket club of my college and currently I am preparing to organize and host the biggest cricket event in the history of my college. </p>
+        </div>
+        <div class="service-item">
+            <i class="fas fa-heart fa-3x"></i>
+            <h3>Communication/Public speaking</h3>
+            <p>I have great communication skills which help me in my day to day life in many ways. I have great communication skills that allow me to make new connections easily anywhere and everywhere I go. I also have great public speaking abilities. I have face my fears and now I am not socially anxious which lets me speak confidently infront of many peoples. These helped me to become the Deputy Director of Umanga Youth Network that is a social service organization.</p>
+        </div>
+        <div class="service-item">
+            <i class="fas fa-laptop fa-3x"></i>
+            <h3>Online Networking</h3>
+            <p>I possess high knowledge in online networking skills and online communication as well. I can easily do online speaking, meetings, etc. and I am also able to easily do online presentations,leadership and many more. This allows me to keep growing even from my home just by using my lapotop any internet. This has gave me many opportunities in life and this is still going on.</p>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <h2>My final introduction.</h2><br>
+        <div class="testimonial-item">
+            <p>I am always ready to learn new things in life that gives me an great advantage in my life and be able to be independent in life.</p>
+            <h3>My speciality.</h3>
+        </div>
+        <div class="testimonial-item">
+            <p>Don't run for success, run for excellence, success will follow you automatically. </p>
+            <h3>My Statement.</h3>
+        </div>
+    </section>
+
+    
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2>Contact Me</h2>
+        <form class="contact-form">
+            <input type="text" placeholder="Your Name">
+            <input type="email" placeholder="Your Email">
+            <textarea placeholder="Your Message"></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="social-icons">
+            <i class="fab fa-facebook"></i>
+            <i class="fab fa-github"></i>
+            <i class="fab fa-instagram"></i>
+        </div>
+        <p>&copy; 2026 Aditya Raj Singh. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
